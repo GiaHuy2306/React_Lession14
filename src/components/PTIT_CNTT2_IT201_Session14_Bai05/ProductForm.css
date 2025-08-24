@@ -1,0 +1,18 @@
+.form-layout {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 200px;
+}
+
+.form-content {
+    border-radius: 6px;
+    border: 1px solid rgb(161, 161, 168);
+    padding: 20px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+input {
+    width: 90%;
+    padding: 8px;
+}
